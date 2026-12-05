@@ -1,14 +1,18 @@
 # Employee-Database-Management-System-Using-Python
-**Python Mini Project**
+
+## Python Mini Project
+
+| **Field** | **Details** |
+|---|---|
 | **Department:** | Electrical Engineering |
 | **Institute:** | Dr. B. C. Roy Engineering College, Durgapur |
 | **Laboratory:** | Python Programming Laboratory | 
 | **Laboratory Code:** | EE - 394 |
 | **Lab Instructor:** | Dr. Kingsuk Majumdar, Ph.D. (Engg.)  |
 | **STA:** | Mr. Rathin Roy |
----
-## Team Members
 
+
+## Team Members
 | **Sl. No.** | **Student Name** | **University Roll Number** | **Dept.** |
 |---:|---|---|---|
 | **1** | Kushal Sarkar | 120016254019 | **EE** |
@@ -16,3 +20,40 @@
 | **3** | Nilay Dey | 120016254021 | **EE** |
 | **4** | Pawan Kumar | 120016254022 | **EE** |
 | **5** | Pritish Ghosh | 120016254023 | **EE** |
+
+## Project Description
+
+The Employee Database Management System is a menu-driven Python application for storing and managing employee information. It uses SQLite for persistent local storage and the CSV module to export employee records.
+
+The application supports adding, viewing, searching, updating and deleting employee records, as well as exporting all records to a CSV file.
+
+## Problem Statement
+
+Maintaining employee details manually can make it difficult to organise, retrieve, modify and preserve records consistently. This project provides a simple console-based application that stores employee details in an SQLite database and provides basic record-management operations.
+
+
+## Algorithm
+
+**STEP-1:** Import the required modules: `sqlite3` and `csv`.
+
+**STEP-2:** Connect to the `employees.db` database (SQLite creates the database if it does not exist).
+
+**STEP-3:** Create the `employees` table if it does not already exist.
+
+**STEP-4:** Display the main menu with the following options:
+
+1. Add Employee
+2. View All Employees
+3. Search Employee
+4. Update Employee
+5. Delete Employee
+6. Export to CSV
+7. Exit
+
+**STEP-5:** Read the user's choice.
+
+**STEP-6:** Call the corresponding function based on the selected choice (1–6).
+
+**STEP-7:** Repeat the menu until the user selects option 7 (Exit).
+
+**STEP-8:** Close the database connection and display the exit message.

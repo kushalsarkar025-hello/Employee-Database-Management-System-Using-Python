@@ -57,3 +57,36 @@ Maintaining employee details manually can make it difficult to organise, retriev
 **STEP-7:** Repeat the menu until the user selects option 7 (Exit).
 
 **STEP-8:** Close the database connection and display the exit message.
+
+## Project Directory Structure
+
+```text
+Employee-Database-Management-System/
+├── README.md
+├── Source_code/
+│   └── main.py
+│
+├── output/
+│   └── employees.csv             # generated after CSV export
+│
+│
+├── screenshots/
+│   └── Main menu.png
+│   └── Adding an employee.png
+│   └── Viewing all employees.png
+│   └── Searching for an employee.png
+│   └── Updating an employee.png
+│   └── Deleting an employee.png
+│   └── Exporting to CSV.png 
+│
+│
+├── docs/
+│    └── Project_Report.pdf
+└── LICENSE    
+```
+
+- The database file `employees.db` and exported file `employees.csv` are created in the program's current working directory by the supplied code.
+- If the program is executed from the repository root, both files will be generated in the root directory unless the file paths are modified in the source code.
+
+
+

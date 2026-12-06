@@ -158,13 +158,32 @@ No `pip install` command is required for the supplied program because it uses on
 
 Add genuine screenshots captured while running the application. Suggested screenshots:
 
-- Main menu
-- Adding an employee
-- Viewing all employees
-- Searching for an employee
-- Updating an employee
-- Deleting an employee
-- Exporting to CSV
+### 1. Main menu
+![Main Menu](Screenshots/1.%20Main%20Menu.png)
+
+### 2. Adding an employee
+
+![Adding an Employee](Screenshots/2.%20Adding%20an%20employee.png)
+
+### 3. Viewing all employees
+
+![Viewing all employees](Screenshots/3.%20Viewing%20all%20employees.png)
+
+### 4. Search an employee
+
+![Search an employee](Screenshots/4.%20Search%20an%20employee.png)
+
+### 5. Updating an employee
+
+![Updating an employee](Screenshots/5.%20Updating%20an%20employee.png)
+
+### 6. Deleting an employee
+
+![Deleting an employee](Screenshots/6.%20Deleting%20an%20employee.png)
+
+### 7. Exported CSV
+
+![Exported CSV](Screenshots/7.%20Exported%20CSV.png)
 
 
 ## Limitations

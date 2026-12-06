@@ -159,32 +159,46 @@ No `pip install` command is required for the supplied program because it uses on
 Add genuine screenshots captured while running the application. Suggested screenshots:
 
 ### 1. Main menu
+
 ![Main Menu](Screenshots/1.%20Main%20Menu.png)
+
+The Main Menu provides a simple, text-based interface for interacting with the Employee Database Management System. It displays seven options: Add Employee, View All Employees, Search Employee, Update Employee, Delete Employee, Export to CSV, and Exit. Users can select an operation by entering the corresponding number. This menu serves as the central navigation point for all application functionalities.
 
 ### 2. Adding an employee
 
 ![Adding an Employee](Screenshots/2.%20Adding%20an%20employee.png)
 
+This page demonstrates the Employee Database Management System's main menu. It displays the existing employee records with their details, including name, designation, department, contact information, joining date, and salary. A new employee record is added successfully with employee code EE006. The updated employee list confirms that the new record has been stored.
+
 ### 3. Viewing all employees
 
 ![Viewing all employees](Screenshots/3.%20Viewing%20all%20employees.png)
+
+It demonstrates the View All Employees feature of the system. By selecting option 2 from the main menu, the system displays all available employee records. The information is presented in a structured tabular format. This feature helps users access and review employee information easily.
 
 ### 4. Search an employee
 
 ![Search an employee](Screenshots/4.%20Search%20an%20employee.png)
 
+It demostrates the Search Employee functionality. The user selects option 3 and enters employee code EE005 to search for a particular employee. The system successfully retrieves the matching record of Karan Mehta. It displays the employee's details in a clear tabular format.
+
 ### 5. Updating an employee
 
 ![Updating an employee](Screenshots/5.%20Updating%20an%20employee.png)
+
+The user selects option 4 and enters employee code EE003 to modify the employee's salary. The new salary value of 55000 is entered, and the system confirms that the record has been updated successfully. The updated employee list verifies the changes.
 
 ### 6. Deleting an employee
 
 ![Deleting an employee](Screenshots/6.%20Deleting%20an%20employee.png)
 
+A new employee, Neha Verma, is added successfully with employee code EE004. After that, the user selects option 5 and enters the employee code EE004 to delete the record. The system confirms successful deletion and displays the updated employee list.
+
 ### 7. Exported CSV
 
 ![Exported CSV](Screenshots/7.%20Exported%20CSV.png)
 
+Here we have demostrated the Export to CSV functionality of the Employee Database Management System. The employee records are exported into a CSV file successfully. The exported file is opened in Microsoft Excel, where all employee details are displayed in separate columns. This feature makes employee data easy to view, organize, and manage
 
 ## Limitations
 

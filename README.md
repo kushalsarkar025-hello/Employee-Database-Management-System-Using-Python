@@ -246,16 +246,19 @@ The Employee Database Management System was tested using various test cases to v
 | 24 | View employee records and check the address field | Address should be displayed with other employee details | Address is stored but not displayed | Fail |
 
 ## Testing Summary
-
 <div align="center">
-
+  
 ```mermaid
 pie showData
     title Employee DBMS - Testing Results
-    "Passed (17)" : 17
-    "Failed (7)" : 7
-  
+    "Passed " : 17
+    "Failed " : 7
+```
 
+- Total Test Cases: 24
+- Passed: 17 (70.83%)
+- Failed: 7 (29.17%)
+---
 ## Testing Conclusion
 
 The testing and validation process covered all major operations of the Employee Database Management System. Most core functionalities, including adding, viewing, searching, updating, and deleting employee records, work according to the implemented logic.

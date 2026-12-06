@@ -183,7 +183,6 @@ Add genuine screenshots captured while running the application. Suggested screen
 - Add sorting and filtering options.
 - Add database backup and restore features.
 - Improve reporting and CSV export options.
-- Wants to make this project automated.
 
 ## Conclusion
 

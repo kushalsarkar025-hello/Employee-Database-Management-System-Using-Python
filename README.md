@@ -246,15 +246,14 @@ The Employee Database Management System was tested using various test cases to v
 | 24 | View employee records and check the address field | Address should be displayed with other employee details | Address is stored but not displayed | Fail |
 
 ## Testing Summary
-<div align="center">
-  
-```mermaid
-pie showData
-    title Employee DBMS - Testing Results
-    "Passed " : 17
-    "Failed " : 7
-```
-</div>
+
+
+| **Sl. No.** | **Testing Category**     | **Total Test Cases** |      **Status**      | **Remarks**                                               |
+| :---------: | ------------------------ | :------------------: | :------------------: | --------------------------------------------------------- |
+|      1      | Functional Testing       |          17          |         Pass         | Core operations work as expected.                         |
+|      2      | Input Validation Testing |           5          |         Fail         | Additional input validation is required.                  |
+|      3      | Output Verification      |           2          |         Fail         | CSV success message and address display need improvement. |
+ 
 - Total Test Cases: 24
 - Passed: 17 (70.83%)
 - Failed: 7 (29.17%)

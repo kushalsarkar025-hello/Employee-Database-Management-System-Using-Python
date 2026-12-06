@@ -254,12 +254,12 @@ pie showData
     "Passed " : 17
     "Failed " : 7
 ```
-
+</div>
 - Total Test Cases: 24
 - Passed: 17 (70.83%)
 - Failed: 7 (29.17%)
----
-## Testing Conclusion
+
+### Testing Conclusion
 
 The testing and validation process covered all major operations of the Employee Database Management System. Most core functionalities, including adding, viewing, searching, updating, and deleting employee records, work according to the implemented logic.
 

@@ -214,6 +214,65 @@ The Employee Database Management System was developed collaboratively by five te
 
 All five members contributed to the development of the Employee Database Management System through database design, programming, integration, testing, and documentation. Their combined efforts helped ensure the successful completion of the project.
 
+## Testing and Validation
+
+The Employee Database Management System was tested using various test cases to validate its functionality, input handling, database operations, and CSV export feature. Both valid and invalid inputs were considered during testing to identify successful operations and possible limitations.
+
+| **Sl. No.** | **Test Case / Input** | **Expected Output** | **Actual Output** | **Status** |
+|:---:|---|---|---|:---:|
+| 1 | Add a new employee with a unique code and numeric salary | `Record added.` | `Record added.` | Pass |
+| 2 | Add an employee with an already existing employee code | `Employee code already exists.` | `Employee code already exists.` | Pass |
+| 3 | Enter a non-numeric salary while adding an employee | `Invalid salary.` | `Invalid salary.` | Pass |
+| 4 | View all employee records when records are available | Displays all employee records in tabular format | Employee records displayed successfully | Pass |
+| 5 | View all employee records when the database is empty | `No records found.` | `No records found.` | Pass |
+| 6 | Search for an employee using a valid employee code | Displays the matching employee record | Matching employee record displayed | Pass |
+| 7 | Search for an employee using a full or partial name | Displays matching employee records | Matching employee records displayed | Pass |
+| 8 | Search using a non-existing employee code or name | `No records found.` | `No records found.` | Pass |
+| 9 | Update an existing employee's name | `Updated.` | `Updated.` | Pass |
+| 10 | Update an employee's department or designation | `Updated.` | `Updated.` | Pass |
+| 11 | Update an employee using an invalid field name | `Invalid field.` | `Invalid field.` | Pass |
+| 12 | Update an employee's salary with a non-numeric value | `Invalid salary.` | `Invalid salary.` | Pass |
+| 13 | Update a non-existing employee code | `Employee not found.` | `Employee not found.` | Pass |
+| 14 | Delete an existing employee record | `Deleted.` | `Deleted.` | Pass |
+| 15 | Delete a non-existing employee record | `Employee not found.` | `Employee not found.` | Pass |
+| 16 | Select an invalid menu option | `Invalid choice.` | `Invalid choice.` | Pass |
+| 17 | Select menu option 7 to exit the application | `Goodbye!` | `Goodbye!` | Pass |
+| 18 | Enter an empty employee name while adding a record | Program should reject the empty name | Record may be added with an empty name | Fail |
+| 19 | Enter an invalid date format (e.g., `15/12/2025`) | Program should reject the invalid date format | Record is accepted without date validation | Fail |
+| 20 | Enter a negative salary while adding an employee | Program should reject negative salary values | Negative salary is accepted | Fail |
+| 21 | Enter an invalid email address | Program should display an invalid email message | Invalid email address is accepted | Fail |
+| 22 | Enter an empty employee code | Program should reject the empty employee code | Empty employee code may be accepted | Fail |
+| 23 | Check the CSV export success message | Should display the actual output file path | Displays `Exported successfully to : {Output_Directory}` literally | Fail |
+| 24 | View employee records and check the address field | Address should be displayed with other employee details | Address is stored but not displayed | Fail |
+
+## Testing Summary
+
+| **Sl. No.** | **Testing Category** | **Total Test Cases** | **Status** | **Remarks** |
+|:---:|---|:---:|:---:|---|
+| 1 | Functional Testing | 17 | Pass | Core operations work as expected. |
+| 2 | Input Validation Testing | 5 | Fail | Additional input validation is required. |
+| 3 | Output Verification | 2 | Fail | CSV success message and address display need improvement. |
+
+
+```mermaid
+pie showData
+    title Employee DBMS - Testing Results
+    "Passed (17)" : 17
+    "Failed (7)" : 7
+```
+
+- Total Test Cases: 24
+- Passed: 17 (70.83%)
+- Failed: 7 (29.17%)
+
+## Testing Conclusion
+
+The testing and validation process covered all major operations of the Employee Database Management System. Most core functionalities, including adding, viewing, searching, updating, and deleting employee records, work according to the implemented logic.
+
+However, certain limitations were identified, such as the absence of email and date validation, acceptance of negative salary values, and minor issues in CSV export messaging and employee record display.
+
+These observations provide opportunities for further improvement and enhancement of the application.
+
 ## Limitations
 
 - The application uses a command-line interface rather than a graphical interface.

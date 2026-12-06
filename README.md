@@ -200,6 +200,20 @@ A new employee, Neha Verma, is added successfully with employee code EE004. Afte
 
 Here we have demostrated the Export to CSV functionality of the Employee Database Management System. The employee records are exported into a CSV file successfully. The exported file is opened in Microsoft Excel, where all employee details are displayed in separate columns. This feature makes employee data easy to view, organize, and manage
 
+## Individual Contribution of Team Members
+
+The Employee Database Management System was developed collaboratively by five team members. Each member was assigned specific responsibilities to ensure the successful completion of the project.
+
+| **S. No.** | **Name** | **Contribution** |
+|:---:|:---|:---|
+| **1** | Kushal Sarkar | Tested all program functionalities, checked invalid inputs and duplicate employee codes, verified CSV export, identified and reported errors, and prepared the project documentation and README file. |
+| **2** | Nayan Ghosh | Created the SQLite database, designed the `employees` table, defined the required fields, and established the database connection using Python's `sqlite3` module. |
+| **3** | Nilay Dey | Developed the employee record insertion functionality and implemented the features for adding and viewing employee records, including basic input validation. |
+| **4** | Pawan Kumar | Implemented employee search, update, and delete functionalities using SQL queries and ensured proper handling of employee records. |
+| **5** | Pritish Ghosh | Developed the CSV export functionality, implemented the main menu system, and integrated the different modules of the application. |
+
+All five members contributed to the development of the Employee Database Management System through database design, programming, integration, testing, and documentation. Their combined efforts helped ensure the successful completion of the project.
+
 ## Limitations
 
 - The application uses a command-line interface rather than a graphical interface.

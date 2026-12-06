@@ -1,0 +1,6 @@
+emp_code,name,designation,department,phone,email,address,date_joined,salary
+EE001,Rahul Sharma,Manager,HR,9876543210,rahul@gmail.com,Kolkata,2020-01-15,550000.0
+EE002,Arjn Sen,Designer,Marketing,9876543214,arjun@gmail.com,Howrah,2023-02-12,30000.0
+EE003,Amit ROy ,Developer,Marketing,9876543211,amit@gmail.com,Durgapur,2022-06-20,45000.0
+EE004,Neha Verma,HR Executive,HR,9876543215,neha@gmail.com,Howrah,2022-04-18,32000.0
+EE005,Karan Mehta,Developer,IT,9876543216,karan@gmail.com,Asansol,2020-11-25,48000.0

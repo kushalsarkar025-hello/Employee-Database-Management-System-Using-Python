@@ -140,3 +140,51 @@ No `pip install` command is required for the supplied program because it uses on
 No `pip install` command is required for the supplied program because it uses only Python standard-library modules.
 
  
+## Main Functions
+
+| Function / Component | Purpose |
+|---|---|
+| Database setup | Connects to SQLite and creates the employee table |
+| `show(rows)` | Displays employee records in a formatted table |
+| `add_employee()` | Accepts and inserts a new employee record |
+| `view_all()` | Retrieves and displays all employee records |
+| `search()` | Searches by exact employee code or partial name |
+| `update()` | Updates a selected employee field |
+| `delete()` | Deletes a record using employee code |
+| `export_csv()` | Exports all records to `employees.csv` |
+| Main menu loop | Routes menu choices to the corresponding functions |
+
+## Sample Output Screenshots
+
+Add genuine screenshots captured while running the application. Suggested screenshots:
+
+- Main menu
+- Adding an employee
+- Viewing all employees
+- Searching for an employee
+- Updating an employee
+- Deleting an employee
+- Exporting to CSV
+
+
+## Limitations
+
+- The application uses a command-line interface rather than a graphical interface.
+- Input validation is limited; phone number, email address and date format are not comprehensively validated.
+- The application does not provide user authentication or role-based access.
+- The displayed employee table omits the address field.
+- The database and CSV file use relative paths based on the current working directory.
+- The application is designed as a basic local project and does not implement multi-user access management.
+
+## Future Scope
+
+- Wants to generatena graphical user interface.
+- Add login and role-based access.
+- Add sorting and filtering options.
+- Add database backup and restore features.
+- Improve reporting and CSV export options.
+- Add automated unit tests.
+
+## Conclusion
+
+The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.

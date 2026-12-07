@@ -1,4 +1,16 @@
 # Employee-Database-Management-System-Using-Python
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data%20Export-CSV-green" />
+  <img src="https://img.shields.io/badge/Project-Python%20Mini%20Project-orange" />
+</p>
+
+<p align="center">
+  <b>A Menu-Driven Employee Record Management Application</b>
+  <br>
+  Developed using Python, SQLite3 and CSV
+</p>
 
 ## Python Mini Project
 
@@ -21,18 +33,18 @@
 | **4** | Pawan Kumar | 120016254022 | **EE** |
 | **5** | Pritish Ghosh | 120016254023 | **EE** |
 
-## Project Description
+## 📌Project Description
 
 The Employee Database Management System is a menu-driven Python application for storing and managing employee information. It uses SQLite for persistent local storage and the CSV module to export employee records.
 
 The application supports adding, viewing, searching, updating and deleting employee records, as well as exporting all records to a CSV file.
 
-## Problem Statement
+## 🔗Problem Statement
 
 Maintaining employee details manually can make it difficult to organise, retrieve, modify and preserve records consistently. This project provides a simple console-based application that stores employee details in an SQLite database and provides basic record-management operations.
 
 
-## Algorithm
+## ⚙️Algorithm
 
 **STEP-1:** Import the required modules: `sqlite3` and `csv`.
 
@@ -58,7 +70,7 @@ Maintaining employee details manually can make it difficult to organise, retriev
 
 **STEP-8:** Close the database connection and display the exit message.
 
-## Project Directory Structure
+## 📂Project Directory Structure
 
 ```text
 Employee-Database-Management-System/

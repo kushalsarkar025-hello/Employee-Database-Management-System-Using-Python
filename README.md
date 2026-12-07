@@ -309,6 +309,12 @@ Finally, we would like to thank everyone who directly or indirectly contributed 
 
 The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.
 
-
+<br></br>
+<p align="center">
+  ⭐ <b>Thank you </b> ⭐
+   <br></br>
+  <br>
+<b>| Department of Electrical Engineering | Dr. B. C. Roy Engineering College, Durgapur | Employee Database Management System | © 2026  |</b>
+</p>
 
 

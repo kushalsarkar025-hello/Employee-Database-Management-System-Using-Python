@@ -300,7 +300,7 @@ These observations provide opportunities for further improvement and enhancement
 
 ## ACKNOWLEDGEMENT
 
-We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, Ph.D. (Engg.) and the Department of Electrical Engineering, Dr. B. C. Roy Engineering College, Durgapur for their valuable guidance and support throughout the completion of our Python Mini Project, “Employee Database Management System Using Python.”
+We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, Ph.D. (Engg.), STA : Mr. Rathin Roy and the Department of Electrical Engineering, Dr. B. C. Roy Engineering College, Durgapur for their valuable guidance and support throughout the completion of our Python Mini Project, “Employee Database Management System Using Python.”
 Finally, we would like to thank everyone who directly or indirectly contributed to the successful completion of this project.
 
 ## Conclusion

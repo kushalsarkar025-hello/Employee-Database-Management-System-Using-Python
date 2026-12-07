@@ -254,9 +254,11 @@ The Employee Database Management System was tested using various test cases to v
 |      2      | Input Validation Testing |           5          |         Fail         | Additional input validation is required.                  |
 |      3      | Output Verification      |           2          |         Fail         | CSV success message and address display need improvement. |
  
-- Total Test Cases: 24
-- Passed: 17 (70.83%)
-- Failed: 7 (29.17%)
+<text weight="medium" color="success">✓ Passed: 17 test cases (70.83%)</text>
+
+<text weight="medium" color="danger">✗ Failed: 7 test cases (29.17%)</text>
+
+Total Test Cases: 24
 
 ### Testing Conclusion
 

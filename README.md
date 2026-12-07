@@ -296,9 +296,16 @@ These observations provide opportunities for further improvement and enhancement
 - Schafer, C. (2017, April 18). Python SQLite Tutorial: Complete Overview - Creating a Database, Table, and Running Queries [Video]. YouTube. Available at: https://youtu.be/pd-0G0MigUA
 
 - Mohit Decodes. (2025, July 13). Student Management System using Python & SQLite Database | Full CRUD App [Video]. YouTube. Available at: https://youtu.be/0EH9R0pwLKs
+
+
+## ACKNOWLEDGEMENT
+
+We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, Ph.D. (Engg.) and the Department of Electrical Engineering, Dr. B. C. Roy Engineering College, Durgapur for their valuable guidance and support throughout the completion of our Python Mini Project, “Employee Database Management System Using Python.”
+Finally, we would like to thank everyone who directly or indirectly contributed to the successful completion of this project.
+
 ## Conclusion
 
-- The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.
+The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.
 
 
 

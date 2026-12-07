@@ -283,6 +283,23 @@ These observations provide opportunities for further improvement and enhancement
 - Add database backup and restore features.
 - Improve reporting and CSV export options.
 
+## References
+
+- Alshammari, A. et al. (2026). Employee Database Management System Research Paper. International Journal of Computer Applications (IJCA), Vol. 187, No. 125. Available at: https://www.ijcaonline.org/archives/volume187/number125/alshammari-ijca-2026-c99fe98d9418.pdf
+
+- Python Software Foundation. sqlite3 — DB-API 2.0 interface for SQLite databases. Python 3 Documentation. Available at: https://docs.python.org/3/library/sqlite3.html
+
+- Python Software Foundation. csv — CSV File Reading and Writing. Python 3 Documentation. Available at: https://docs.python.org/3/library/csv.html
+
+- McAdams, M. Using CSV Files in Python. Python Advanced Web Apps Documentation (Read the Docs). Available at: https://python-adv-web-apps.readthedocs.io/en/latest/csv.html
+
+- Schafer, C. (2017, April 18). Python SQLite Tutorial: Complete Overview - Creating a Database, Table, and Running Queries [Video]. YouTube. Available at: https://youtu.be/pd-0G0MigUA
+
+- Mohit Decodes. (2025, July 13). Student Management System using Python & SQLite Database | Full CRUD App [Video]. YouTube. Available at: https://youtu.be/0EH9R0pwLKs
 ## Conclusion
 
-The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.
+- The project demonstrates how Python can be used with SQLite to build a basic employee-record management application. It combines user input, functions, conditional logic, exception handling, SQL operations and CSV file handling. The project provides practical experience in database connectivity and structured programming.
+
+
+
+

@@ -20,7 +20,7 @@
 | **Institute:** | Dr. B. C. Roy Engineering College, Durgapur |
 | **Laboratory:** | Python Programming Laboratory | 
 | **Laboratory Code:** | EE - 394 |
-| **Lab Instructor:** | Dr. Kingsuk Majumdar, Ph.D. (Engg.)  |
+| **Lab Instructor:** | Kingsuk Majumdar, Ph.D. (Engg.)  |
 | **STA:** | Mr. Rathin Roy |
 
 

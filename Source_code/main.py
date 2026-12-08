@@ -31,7 +31,7 @@ COLS = ["emp_code", "name", "designation", "department",
 
 # Function to display employee records in a formatted table
 def show(rows):
-    # Check whether any records are available
+    
     if not rows:
         print("No records found.")
         return

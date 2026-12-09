@@ -186,7 +186,7 @@ MENU = """
 actions = {"1": add_employee, "2": view_all, "3": search,
            "4": update, "5": delete, "6": export_csv}
 
-# Infinite loop to repeatedly display the menu
+
 while True:
     print(MENU)
 

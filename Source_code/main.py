@@ -51,7 +51,7 @@ def show(rows):
 
 # Function to add a new employee record
 def add_employee():
-    # Accept employee details from the user
+    
     data = [input("Employee code : "), input("Name          : "),
             input("Designation   : "), input("Department    : "),
             input("Phone         : "), input("Email         : "),

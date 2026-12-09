@@ -85,8 +85,7 @@ def view_all():
 def search():
     key = input("Enter code or name to search: ")
 
-    # Use parameterized query to search safely
-    # LIKE allows partial matching of employee names
+    # Use parameterized query to search safely ..... and allows partial matching of employee names
     cur.execute("SELECT * FROM employees WHERE emp_code = ? OR name LIKE ?",
                 (key, f"%{key}%"))
 
@@ -174,7 +173,7 @@ def export_csv():
 # Menu displayed to the user
 MENU = """
 ===== EMPLOYEE DATABASE =====
-1. Add employee
+1. Add Employee
 2. View all employees
 3. Search employee
 4. Update employee

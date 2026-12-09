@@ -107,29 +107,7 @@ Employee-Database-Management-System/
 - SQLite database support provided by Python's `sqlite3` module.
 - No third-party Python packages are required by the supplied source code.
 
-## Installation and Execution
-
-1. Install Python 3.
-2. Download or clone this repository.
-3. Open a terminal in the repository directory.
-4. Check the Python installation:
-
-   ```bash
-   python --version
-   ```
-
-5. Run the program:
-
-   ```bash
-   python src/main.py
-   ```
-
-   On some systems, use `python3 src/main.py`.
-
-6. Select a menu option and follow the prompts. Select option `7` to exit.
-
-No `pip install` command is required for the supplied program because it uses only Python standard-library modules.
-
+ 
 ## Installation and Execution
 
 1. Install Python 3.

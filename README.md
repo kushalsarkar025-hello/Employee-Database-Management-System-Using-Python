@@ -36,8 +36,7 @@
 ## 📌Project Description
 
 The Employee Database Management System is a menu-driven Python application for storing and managing employee information. It uses SQLite for persistent local storage and the CSV module to export employee records.
-
-The application supports adding, viewing, searching, updating and deleting employee records, as well as exporting all records to a CSV file.
+This application supports adding, viewing, searching, updating and deleting employee records, as well as exporting all records to a CSV file.
 
 ## 🔗Problem Statement
 

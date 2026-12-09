@@ -173,7 +173,7 @@ def export_csv():
 # Menu displayed to the user
 MENU = """
 ===== EMPLOYEE DATABASE =====
-1. Add Employee
+1. Add employee
 2. View all employees
 3. Search employee
 4. Update employee
